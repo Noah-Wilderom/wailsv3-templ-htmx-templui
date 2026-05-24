@@ -1,0 +1,7 @@
+{
+  "componentsDir": "web/components/ui",
+  "utilsDir": "web/utils",
+  "moduleName": "ui-stage",
+  "jsDir": "web/assets/js",
+  "jsPublicPath": "/assets/js"
+}

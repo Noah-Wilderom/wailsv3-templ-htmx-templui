@@ -1,0 +1,24 @@
+package components
+
+import (
+	"fmt"
+	"strconv"
+
+	"{{.ModulePath}}/web/components/ui/button"
+)
+
+templ Counter(count int) {
+	<div id="counter" class="flex items-center gap-3">
+		<span class="text-lg">Count: { strconv.Itoa(count) }</span>
+		@button.Button(button.Props{
+			Attributes: templ.Attributes{
+				"hx-post":   "/api/counter/inc",
+				"hx-vals":   fmt.Sprintf(`{"count": %d}`, count),
+				"hx-target": "#counter",
+				"hx-swap":   "outerHTML",
+			},
+		}) {
+			+1
+		}
+	</div>
+}

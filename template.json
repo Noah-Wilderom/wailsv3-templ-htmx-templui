@@ -1,0 +1,9 @@
+{
+  "schema": 3,
+  "name": "htmx-templ-ui",
+  "shortname": "htmx-templ-ui",
+  "author": "Noah Wilderom",
+  "description": "Wails v3 + HTMX + Templ + templUI (shadcn-style components)",
+  "helpurl": "https://github.com/wilderomn/wails3-templ-htmx",
+  "version": "v0.1.0"
+}

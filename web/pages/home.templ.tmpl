@@ -1,0 +1,29 @@
+package pages
+
+import (
+	"{{.ModulePath}}/web/components"
+	"{{.ModulePath}}/web/components/ui/card"
+)
+
+templ Home() {
+	@components.Layout("Home") {
+		<main class="mx-auto max-w-2xl p-8 space-y-8">
+			<h1 class="text-3xl font-bold text-slate-900">Wails v3 + HTMX + Templ + templUI</h1>
+			<p class="text-slate-700">A starter for desktop apps with server-rendered HTML and shadcn-style components.</p>
+			@card.Card() {
+				@card.Content() {
+					@components.Counter(0)
+				}
+			}
+			@card.Card() {
+				@card.Content() {
+					@components.Greeter()
+				}
+			}
+			@components.Footer()
+			<p class="text-sm text-slate-500">
+				Add more components with <code class="rounded bg-slate-100 px-1">templui add &lt;name&gt;</code> — see <a class="underline" href="https://templui.io/docs" target="_blank">templui.io/docs</a>.
+			</p>
+		</main>
+	}
+}
